@@ -3,7 +3,7 @@
     "version": 4,
     "company": "anthropic",
     "consecutive_failures": 0,
-    "last_success_at": 1796079594.3765514
+    "last_success_at": 1796125361.636425
   },
   "jobs": {
     "513aa575236fb049143313e72a34ac39c00d6afb2a93b8193779f25befe1a0c1": {
@@ -177,6 +177,310 @@
     "03bc258db1cd4ef956f9c9165c918eb59d149a70bb953326e1fcb94fa13ff5ff": {
       "first_seen": 1796079594.3446012,
       "posted": "2026-11-30"
+    },
+    "0cf3b261e44dc5eeced560fd170ca2b9b483aa5fe19d374388d4fe26fcbe2707": {
+      "first_seen": 1796125358.956655,
+      "posted": "2026-12-01"
+    },
+    "062e9169ef8292cec95d941f828f1f7053c1446b711ceef53e9f864ea68f9ab1": {
+      "first_seen": 1796125358.9566581,
+      "posted": "2026-12-01"
+    },
+    "a1170ed44c2db212eff5431aa1b0b3eebe22f27a2b673be8aef0ebef4ed2e0ba": {
+      "first_seen": 1796125358.9566596,
+      "posted": "2026-12-01"
+    },
+    "db823c2c9a6c8f906f39409a4397f988f64b372b04c5186739c978ab8d02c3d4": {
+      "first_seen": 1796125358.9566605,
+      "posted": "2026-12-01"
+    },
+    "971e9dad1c073e976ad6764bdef4942020818f265b6ac36012285d5b6af84a99": {
+      "first_seen": 1796125358.9566615,
+      "posted": "2026-12-01"
+    },
+    "7c9fd6ba358bd90208db13fedbabe75c74e1bb69c9a10696e342fe4b53f69150": {
+      "first_seen": 1796125358.9566634,
+      "posted": "2026-12-01"
+    },
+    "bf9eb246d7abd428a66f3aee618a71fba9cc712864298b7aab25ac8243dd0aff": {
+      "first_seen": 1796125358.9566658,
+      "posted": "2026-12-01"
+    },
+    "aa71aeddfc2f011043db5f27e49c3873e815b0bb3686e2c8c68a66b8895d347b": {
+      "first_seen": 1796125358.9566667,
+      "posted": "2026-12-01"
+    },
+    "ee23cd4286f76b96efd7289307b83bb0ce4110f7d13dce04da76d787a0eee4a1": {
+      "first_seen": 1796125358.9566677,
+      "posted": "2026-12-01"
+    },
+    "4accf777484b10fc338d8d7902840ceebd4d0f39ccfe86cee7d5be48437d7e5f": {
+      "first_seen": 1796125358.956669,
+      "posted": "2026-12-01"
+    },
+    "032466d9aa26d0e87bc9c80618d311265d2254844d470573962ceb1b65bdcfac": {
+      "first_seen": 1796125358.9566705,
+      "posted": "2026-12-01"
+    },
+    "2eea6d49efb4025cd5a353f0d964d74adb62b48c79d5aca7f54c670380a99204": {
+      "first_seen": 1796125358.9566715,
+      "posted": "2026-12-01"
+    },
+    "0390ee8384d79759cd4d64ad9658a0bd334122f252de7b98f9a24246b2b9d990": {
+      "first_seen": 1796125358.9566724,
+      "posted": "2026-12-01"
+    },
+    "b7f9c9d7fcba426fe3c178213e0540765f7ce68359e793d62ec8cbcda5956155": {
+      "first_seen": 1796125358.9566734,
+      "posted": "2026-12-01"
+    },
+    "08bd01875dc8161e457be2f8f80b9708c0325a58b04e7284bd8e11ce6ce2b6cf": {
+      "first_seen": 1796125358.9566743,
+      "posted": "2026-12-01"
+    },
+    "339152f6cbcddf493d637c88df9e8a6cbde2fdd8cf3c78952e65029723e2e214": {
+      "first_seen": 1796125358.9566753,
+      "posted": "2026-12-01"
+    },
+    "af57f1215de934d3561f5d212faf55c2c6166ce56c692b6e4612f04073a26fe3": {
+      "first_seen": 1796125358.956677,
+      "posted": "2026-12-01"
+    },
+    "3ebc942fdf35e37a5b1402df6c20c86d656823d62361077874041c25bee0a51d": {
+      "first_seen": 1796125358.9566777,
+      "posted": "2026-12-01"
+    },
+    "23755bd118bceb5585ea3e88ef819d40cb08a0be268075a55720fadd5e330bd5": {
+      "first_seen": 1796125358.9566784,
+      "posted": "2026-12-01"
+    },
+    "e18ed7cdbf959875a2d17401295004f8e52e1c04a061dd0edfcc76773f5c934d": {
+      "first_seen": 1796125358.9566805,
+      "posted": "2026-12-01"
+    },
+    "282714d9b216543984a8aa22971ea5951a076a172924f5c8851580dd4b5b6af5": {
+      "first_seen": 1796125358.9566815,
+      "posted": "2026-12-01"
+    },
+    "0b9c8589b863f62495ff5bd0a80d20b02c2db5a9de9181cde95882bbf38a5bac": {
+      "first_seen": 1796125358.9566827,
+      "posted": "2026-12-01"
+    },
+    "8d37d4ac3dd985c7aa11fb964d6c2dcb623e38ea1a45c18c7c2804eee8a8eadf": {
+      "first_seen": 1796125358.9566846,
+      "posted": "2026-12-01"
+    },
+    "c7cda61ba6b7bf7cef48e735bb43907087845db87e9b6ad7565dbcdc34460f1c": {
+      "first_seen": 1796125358.9566863,
+      "posted": "2026-12-01"
+    },
+    "3824c3311e5a338930eba8feb59240304a9b984f066810f7ab2319c04c91974c": {
+      "first_seen": 1796125358.9566882,
+      "posted": "2026-12-01"
+    },
+    "d896e4c9b784f0926e50ff6294fcf4784beb519724bfd24844b64bab2c3345a1": {
+      "first_seen": 1796125358.956689,
+      "posted": "2026-12-01"
+    },
+    "6f368dd02ed0afb7307240ce5fc50f977e1e7d865f778b78ba48c536bbca78bc": {
+      "first_seen": 1796125358.9566908,
+      "posted": "2026-12-01"
+    },
+    "aba34e9869d73c917f79c53d93d217a46c226bacdf5aae1fcc8ef026cfc913f6": {
+      "first_seen": 1796125358.9566917,
+      "posted": "2026-12-01"
+    },
+    "cfe2b14acb01b3f9b5ad96c0606d20c24bbf1931b6afe22f024eccdc700305d9": {
+      "first_seen": 1796125358.9566927,
+      "posted": "2026-12-01"
+    },
+    "e41bcc8fd64c6b6707650f27ed41bb5db83da8bde9309142c72d64d9fab2295b": {
+      "first_seen": 1796125358.9566944,
+      "posted": "2026-12-01"
+    },
+    "ce69eb4b918c121bf253e85106a99c1e6846d0b1fc7f73d65cfd9eee2ed50422": {
+      "first_seen": 1796125358.9566956,
+      "posted": "2026-12-01"
+    },
+    "aed2bed391227f645f9f014aec297e6143a7a73fe8830622a72a99e11425edf5": {
+      "first_seen": 1796125358.9566965,
+      "posted": "2026-12-01"
+    },
+    "9d91adff429bfacc6100dbc9042fc556572a1c5b349988b4186df38167fb501f": {
+      "first_seen": 1796125358.956698,
+      "posted": "2026-12-01"
+    },
+    "3ef9a23a3efe8dd6f81f0e47b0a89a386abf706382b04df3091881ad9cfe9e57": {
+      "first_seen": 1796125358.9566991,
+      "posted": "2026-12-01"
+    },
+    "757f860a6c82c1bfacdb5832ec55630ef396697b94e6815cdfa6183c1a3ef0a2": {
+      "first_seen": 1796125358.956701,
+      "posted": "2026-12-01"
+    },
+    "291f3ef5237c60ed7e934d389a733596eea2b673c0e592af67eeb0bd2a1355df": {
+      "first_seen": 1796125358.9567027,
+      "posted": "2026-12-01"
+    },
+    "d36097091137e3c504974d6e274e4598e44c4c22b710ee9a5f2e11486458cfbe": {
+      "first_seen": 1796125358.9567037,
+      "posted": "2026-12-01"
+    },
+    "56d8d6ce429ead3920f39577a599b50ad1e19b07c4807a3142f0525410e19493": {
+      "first_seen": 1796125358.9567063,
+      "posted": "2026-12-01"
+    },
+    "8ab4aedf37f7a72441a3dcbc9bee02b5703fbbe5f579440546e22afbc8c6690b": {
+      "first_seen": 1796125358.9567072,
+      "posted": "2026-12-01"
+    },
+    "cb313e4e003c61892c53d30c07476580eaa0ebd3bdf8bbed1226366cf081349d": {
+      "first_seen": 1796125358.9567094,
+      "posted": "2026-12-01"
+    },
+    "b07ac7976e098470a3aea72ddbc1e675cfe75b841fb1cc35e4673c00d1449a56": {
+      "first_seen": 1796125358.95671,
+      "posted": "2026-12-01"
+    },
+    "a2ce39c3ec136ecbfe03194a26874a438cf559412ae4fcfb6fd3865006ebb1bc": {
+      "first_seen": 1796125358.956711,
+      "posted": "2026-12-01"
+    },
+    "36f8ab90f785da2d7d89c502624d0e78f40c6a35bee3d709e07567fcee92657d": {
+      "first_seen": 1796125358.956713,
+      "posted": "2026-12-01"
+    },
+    "aa95cb1e4436f1c27695f80c5a4d6a3088cf2bf02264e187e1e55453f17e3cbd": {
+      "first_seen": 1796125358.956715,
+      "posted": "2026-12-01"
+    },
+    "bc8f457027ff28d1fd409d230f3440e3ff08ff6fbca13cdabd02c4042c15893b": {
+      "first_seen": 1796125358.956716,
+      "posted": "2026-12-01"
+    },
+    "4218dd91146430cbda9dfa3ea4efe4ab03866fefa8b34f5ddd2ffbaf2dd3295f": {
+      "first_seen": 1796125358.956718,
+      "posted": "2026-12-01"
+    },
+    "6dedb8ad58978f7a2b480897f71388a8085b19013e7f8e3b9b02c26dcfe52914": {
+      "first_seen": 1796125358.9567192,
+      "posted": "2026-12-01"
+    },
+    "7adc346990e690cffad9e72162c008b76d2bda73ad8f61a4949b9a0f8772f143": {
+      "first_seen": 1796125358.9567204,
+      "posted": "2026-12-01"
+    },
+    "f2c24c2c9c44cc0bf9e789b8d26a0fcc5936ac22911025bff2081b27ac9d0a77": {
+      "first_seen": 1796125358.956721,
+      "posted": "2026-12-01"
+    },
+    "dbe48a692542b52f928c093772ff546acae84d71ff4342b9396b7f13dfd739f3": {
+      "first_seen": 1796125358.956723,
+      "posted": "2026-12-01"
+    },
+    "5eea49572bd7c1cfe99d99d9566e04f2cbea7e676fc5dd2749840516c28c5938": {
+      "first_seen": 1796125358.956724,
+      "posted": "2026-12-01"
+    },
+    "df3441a018b303aecf86c4b3daefdd79a2d6d3545ff6328aca4b0bbfec05d725": {
+      "first_seen": 1796125358.956725,
+      "posted": "2026-12-01"
+    },
+    "cfb6990a19a9a8febaf1cdca05d6cbc4d441618a8be590c894cf8388f88bec42": {
+      "first_seen": 1796125358.9567258,
+      "posted": "2026-12-01"
+    },
+    "01cb801e5e1338b5e8a275a8982e61abc6b939db9b5c95cd4ab733a33127b73e": {
+      "first_seen": 1796125358.9567268,
+      "posted": "2026-12-01"
+    },
+    "7bbaa921dda66f202baa0675c49c066704fa0268a61d3914b77973cb12aeacf6": {
+      "first_seen": 1796125358.9567285,
+      "posted": "2026-12-01"
+    },
+    "c5c575864dac9eb160aa9c5652785bb526906f602aed6b521e79c8b0a11923ad": {
+      "first_seen": 1796125358.9567301,
+      "posted": "2026-12-01"
+    },
+    "5abfcea719ba060e71336cf2c64b1eaa880804edd2b06aaa00de35d860f28dcb": {
+      "first_seen": 1796125358.956731,
+      "posted": "2026-12-01"
+    },
+    "57ced8c393d2bf5602135fe199d18de9f710637ef97a45affd2f1eeb8d0646c4": {
+      "first_seen": 1796125358.9567318,
+      "posted": "2026-12-01"
+    },
+    "92f61165e8e1100a0ea9154b2faf550fea6da795593c0e43643a4c519687b9f0": {
+      "first_seen": 1796125358.9567327,
+      "posted": "2026-12-01"
+    },
+    "8e3ac205b999279ac55c89bc304c0cb5e967f997bc7e4c485b7ac5f4e181ff95": {
+      "first_seen": 1796125358.956736,
+      "posted": "2026-12-01"
+    },
+    "4e60579cc840cc528dd8737e3e901f0ff0be0a81583a891d1affb099c93510ac": {
+      "first_seen": 1796125358.9567368,
+      "posted": "2026-12-01"
+    },
+    "9636f5db5bfadb1471046c859a48b21d2a45613d616aa7ccac42fb72415f0c96": {
+      "first_seen": 1796125358.9567378,
+      "posted": "2026-12-01"
+    },
+    "858385d91b0b339fc02e97acd5c55ee163e1c08e0d880ea1ca46e00ce7f8f11f": {
+      "first_seen": 1796125358.9567387,
+      "posted": "2026-12-01"
+    },
+    "82a7a04deca207badbbdc7108b9db1c03988ac5b3bebc38747a7ca3e411aae2a": {
+      "first_seen": 1796125358.9567397,
+      "posted": "2026-12-01"
+    },
+    "4e3908f5f8d96e8d2003aee6a044ce7bd9e9dc70556bcd29c4fe89a91e0f620c": {
+      "first_seen": 1796125358.9567413,
+      "posted": "2026-12-01"
+    },
+    "178afcdc027036db51d13854cc30483a1ab072d7a865510f4cc7ce69473650f7": {
+      "first_seen": 1796125358.9567423,
+      "posted": "2026-12-01"
+    },
+    "50d5811a7508c0b5de3f0ba0d11644c3285707bab1cb004e9350bdcbf09eae44": {
+      "first_seen": 1796125358.9567435,
+      "posted": "2026-12-01"
+    },
+    "1926fd23faabb998f6ad8004d093e4d7b2f5d58bc771b9e619a8f86fb45fd001": {
+      "first_seen": 1796125358.956745,
+      "posted": "2026-12-01"
+    },
+    "6bdcb2b94fb632dd9e0e742ff428ce0b88c1b8f9128e82674926c54a2f8c457b": {
+      "first_seen": 1796125358.9567478,
+      "posted": "2026-12-01"
+    },
+    "43baa4cbf4cd273513e65ad6850a3a2563b8f6beb756b68333e964ff2b302a3f": {
+      "first_seen": 1796125358.9567487,
+      "posted": "2026-12-01"
+    },
+    "381b9b129048be62b05b54475244e59081c8ab83f369b7db65d5c5785ea69ee3": {
+      "first_seen": 1796125358.95675,
+      "posted": "2026-12-01"
+    },
+    "2b47ed640088527bf511c6cefc5b03a6f718aebc1f5fc244a38273466074fc8c": {
+      "first_seen": 1796125358.9567523,
+      "posted": "2026-12-01"
+    },
+    "283899a3cd37005ade2cbcc396662ce56bbd3cdf913e214dfa68b230c521879a": {
+      "first_seen": 1796125358.9567535,
+      "posted": "2026-12-01"
+    },
+    "d8e3928ada88827a464fe4c85c0d58b1ce0becdcef93d0182909969207637b33": {
+      "first_seen": 1796125358.9567573,
+      "posted": "2026-12-01"
+    },
+    "29401d08e5e1d95f84f6846b7842c782df19125ce19d38f17cf30527a054953b": {
+      "first_seen": 1796125358.9567583,
+      "posted": "2026-12-01"
+    },
+    "4585dd8ca2a90bc7a511474a29fb3b217a185353397f14ffcca88564cebead6b": {
+      "first_seen": 1796125358.9567592,
+      "posted": "2026-12-01"
     }
   }
 }
