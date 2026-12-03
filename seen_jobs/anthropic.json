@@ -3,7 +3,7 @@
     "version": 4,
     "company": "anthropic",
     "consecutive_failures": 0,
-    "last_success_at": 1796203818.0919957
+    "last_success_at": 1796299177.1884055
   },
   "jobs": {
     "513aa575236fb049143313e72a34ac39c00d6afb2a93b8193779f25befe1a0c1": {
@@ -481,6 +481,26 @@
     "4585dd8ca2a90bc7a511474a29fb3b217a185353397f14ffcca88564cebead6b": {
       "first_seen": 1796125358.9567592,
       "posted": "2026-12-01"
+    },
+    "61caba7e8a155b905cdeb2e49cfb8f85469c6677659ff8ac21d1e2331d7692f6": {
+      "first_seen": 1796299176.1209364,
+      "posted": "2026-12-03"
+    },
+    "d8d7b775f70bfbdcf77600785d6011f5c261a0aa8ef6e0d6674d9849cd2f370d": {
+      "first_seen": 1796299176.1209402,
+      "posted": "2026-12-03"
+    },
+    "d5a63a7b2bb8475ae4bb7694d2c2250b49b42d2b183ec9fadeb9b642547504b8": {
+      "first_seen": 1796299176.1209416,
+      "posted": "2026-12-03"
+    },
+    "0200dadf917b45d9ae75a38d038bdfe10a0661afa587506fef08b74bec51fc46": {
+      "first_seen": 1796299176.1209426,
+      "posted": "2026-12-03"
+    },
+    "f92e630b295e1a774bbb0b795a0c1a4224b2287d271ed8af7ee70263d01db6a9": {
+      "first_seen": 1796299176.1209438,
+      "posted": "2026-12-03"
     }
   }
 }
