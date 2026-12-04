@@ -3,7 +3,7 @@
     "version": 4,
     "company": "chime",
     "consecutive_failures": 0,
-    "last_success_at": 1796401838.153323
+    "last_success_at": 1796427117.3862963
   },
   "jobs": {
     "cae2ac3c8006b8007175403c52138e9855a368f8590e38cabb7bdb11991a8d41": {
@@ -137,6 +137,14 @@
     "feab15b3bce77b608f64b683b383c19eb37e6e00e2284ffabafedb744bae5f6e": {
       "first_seen": 1795220720.366051,
       "posted": "2026-11-20"
+    },
+    "606e25f26e0cecddb1afdef726492b07d78774b2b179ef0426782ca06c8db7c3": {
+      "first_seen": 1796427117.3514287,
+      "posted": "2026-12-04"
+    },
+    "8749c03dd928d554cff781b306c04d3a5930d94367325b3ab0e02c782bc7f159": {
+      "first_seen": 1796427117.351431,
+      "posted": "2026-12-04"
     }
   }
 }
