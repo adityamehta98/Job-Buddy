@@ -3,7 +3,7 @@
     "version": 4,
     "company": "uber",
     "consecutive_failures": 0,
-    "last_success_at": 1796414682.144553
+    "last_success_at": 1796415415.254168
   },
   "jobs": {
     "baff53b7d0ea5300feacc924c9c5a9bd731b63c5a6601c10d7cf3ff158e1b912": {
@@ -292,6 +292,10 @@
     },
     "7de0d2b456629e8a2c01e4fb016adef7891568dd6e4c1c1bfdeb79d686172501": {
       "first_seen": 1796374040.8283918,
+      "posted": "2026-12-04"
+    },
+    "0472592b27da7aaf83c2baa7766b99a45e0ae0dda3e73f15fac66b470f7d40fb": {
+      "first_seen": 1796415415.2214017,
       "posted": "2026-12-04"
     }
   }
