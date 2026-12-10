@@ -3,7 +3,7 @@
     "version": 4,
     "company": "anthropic",
     "consecutive_failures": 0,
-    "last_success_at": 1796848749.4503026
+    "last_success_at": 1796893517.3929894
   },
   "jobs": {
     "513aa575236fb049143313e72a34ac39c00d6afb2a93b8193779f25befe1a0c1": {
@@ -521,6 +521,10 @@
     "3a243363f198cb87e113e28d8aa4d74eedc9cd9568eaab5ecd6fef768acde66c": {
       "first_seen": 1796764851.6374457,
       "posted": "2026-12-08"
+    },
+    "99d017b89a8ee3fef1b98f3bedfc125fde9dab55c0159191336e7bed4b0e89c1": {
+      "first_seen": 1796893517.3483722,
+      "posted": "2026-12-10"
     }
   }
 }
