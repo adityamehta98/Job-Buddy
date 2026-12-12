@@ -2,10 +2,10 @@
   "_meta": {
     "version": 4,
     "company": "cvs_wd",
-    "consecutive_failures": 9,
+    "consecutive_failures": 10,
     "last_success_at": 1797058934.1025214,
     "last_error": "Unexpected error: No jobs extracted from the first page after retries",
-    "last_failure_at": 1797067111.5343347,
+    "last_failure_at": 1797067978.7839644,
     "last_error_alert_at": 1797060805.9545877
   },
   "jobs": {}
