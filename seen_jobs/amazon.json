@@ -5,7 +5,7 @@
     "consecutive_failures": 1252,
     "last_success_at": 1796756483.0097322,
     "last_error": "Unexpected error: No jobs extracted from the first page after retries",
-    "last_failure_at": 1797877025.7708921,
+    "last_failure_at": 1797877577.2769032,
     "last_error_alert_at": 1797867979.0044618
   },
   "jobs": {}
