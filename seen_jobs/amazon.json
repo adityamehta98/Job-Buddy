@@ -2,10 +2,10 @@
   "_meta": {
     "version": 4,
     "company": "amazon",
-    "consecutive_failures": 1315,
+    "consecutive_failures": 1316,
     "last_success_at": 1796756483.0097322,
     "last_error": "Unexpected error: No jobs extracted from the first page after retries",
-    "last_failure_at": 1797932777.2149632,
+    "last_failure_at": 1797933712.219223,
     "last_error_alert_at": 1797912117.7913842
   },
   "jobs": {}
