@@ -3,7 +3,7 @@
     "version": 4,
     "company": "lyft",
     "consecutive_failures": 0,
-    "last_success_at": 1798325257.3596199
+    "last_success_at": 1798326157.9379945
   },
   "jobs": {
     "1e8a4a79e9767a0f4f7cc2aaf0d6caf46ee314c19ab5baefe4c9f5c2afbc4601": {
